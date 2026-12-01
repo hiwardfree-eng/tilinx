@@ -1,0 +1,2 @@
+{"ts":"2026-12-01T17:29:36.549Z","key":"TILIN-TEST-AAAA-BBBB","device":"devhash1","ok":true,"plan":"lifetime"}
+{"ts":"2026-12-01T17:29:36.574Z","key":"TILIN-TEST-AAAA-BBBB","device":"other","ok":false,"reason":"device-locked"}
